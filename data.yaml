@@ -1,0 +1,10 @@
+# Ultralytics RT-DETR Retraining Dataset Config
+# Combine verified true_positives (with boxes) + false_positives (empty .txt hard negatives)
+# and split into train/ and val/ folders before training.
+
+path: /kaggle/working/weapon_train_dataset
+train: images/train
+val: images/val
+
+names:
+  0: weapon
